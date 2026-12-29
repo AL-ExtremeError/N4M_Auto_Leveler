@@ -14,7 +14,7 @@ The Elegoo Neptune 4 Max Auto-Z-Offset & Auto-Leveling Sensor System leverages t
 **Description**  
 This system utilizes the **Raspberry Pi Pico** as the central controller, processing sensor data from the **HX711** (a 24-bit analog-to-digital converter) to measure and adjust the printer’s Z-axis height automatically. The **HX711** is paired with a **Strain Gauge** to gather the signals and process a nozzle tap on the printer bed.  
 
-The sensor system works by detecting bed surface irregularities (via the strain guage sensors) and calculating the required Z-offset adjustments. The Raspberry Pi Pico processes this data in real time, sending signals to the printer’s firmware to level the bed and optimize the first-layer height. This setup eliminates manual calibration, improves print adhesion, and ensures consistent results across multiple prints.  
+The sensor system works by detecting bed surface (via the strain gauge sensors) and the Raspberry Pi Pico processes this data in real time, sending signals to the printer’s firmware (typically Klipper) to automatically set the Z-offset and level the bed to optimize the first-layer height. This setup eliminates manual calibration, improves print adhesion, and ensures consistent results across multiple prints.  
 
 **Key Features**  
 - **Precision**: High-resolution HX711 ADC for accurate sensor readings.  
@@ -23,4 +23,4 @@ The sensor system works by detecting bed surface irregularities (via the strain 
 - **Automation**: Reduces manual intervention for bed leveling and Z-offset calibration.  
 
 
-This solution is ideal for users seeking a cost-effective, customizable upgrade to their 3D printer’s Z-offset calibration and auto-leveling capabilities.
+This solution is ideal for users seeking a DIY retrofit, customizable upgrade to their 3D printer’s Z-offset calibration and auto-leveling capabilities.
